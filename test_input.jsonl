@@ -1,0 +1,3 @@
+{"id": "TEST-001", "text": "No conflict", "annotations": [{"annotator": "A1", "intent": "billing_issue", "urgency": "high"}, {"annotator": "A2", "intent": "billing_issue", "urgency": "high"}]}
+{"id": "TEST-002", "text": "Intent conflict", "annotations": [{"annotator": "A1", "intent": "billing_issue", "urgency": "high"}, {"annotator": "A2", "intent": "bug_report", "urgency": "high"}]}
+{"id": "TEST-003", "text": "Urgency conflict", "annotations": [{"annotator": "A1", "intent": "billing_issue", "urgency": "high"}, {"annotator": "A2", "intent": "billing_issue", "urgency": "low"}]}
