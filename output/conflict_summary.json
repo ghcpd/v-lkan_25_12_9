@@ -1,0 +1,18 @@
+{
+  "total_samples": 50,
+  "conflict_samples": 7,
+  "conflict_percentage": 14.0,
+  "conflict_types": {
+    "intent_mismatch": 7,
+    "urgency_mismatch": 6
+  },
+  "conflict_sample_ids": [
+    "TICK-0026",
+    "TICK-0027",
+    "TICK-0028",
+    "TICK-0046",
+    "TICK-0047",
+    "TICK-0048",
+    "TICK-0049"
+  ]
+}

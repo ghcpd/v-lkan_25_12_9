@@ -1,0 +1,169 @@
+{
+  "summary": {
+    "total_samples": 50,
+    "conflict_samples": 7,
+    "conflict_percentage": 14.0,
+    "conflict_types": {
+      "intent_mismatch": 7,
+      "urgency_mismatch": 6
+    },
+    "conflict_sample_ids": [
+      "TICK-0026",
+      "TICK-0027",
+      "TICK-0028",
+      "TICK-0046",
+      "TICK-0047",
+      "TICK-0048",
+      "TICK-0049"
+    ]
+  },
+  "conflicts": [
+    {
+      "id": "TICK-0026",
+      "text": "I want a refund but the app says payment failed.",
+      "labels": [
+        {
+          "annotator": "ann_01",
+          "label": "billing_issue|high"
+        },
+        {
+          "annotator": "ann_02",
+          "label": "bug_report|medium"
+        },
+        {
+          "annotator": "ann_03",
+          "label": "billing_issue|high"
+        }
+      ],
+      "is_conflict": true,
+      "conflict_reason": "Intent disagreement detected: billing_issue(2), bug_report(1). The text contains multiple aspects or is ambiguous about primary issue. Urgency disagreement detected: high(2), medium(1). Annotators may interpret severity differently. Possible cause: Text mentions mixed billing and technical issues and mixed account and billing issues. This may justify different interpretations.",
+      "suggested_label": "billing_issue|high"
+    },
+    {
+      "id": "TICK-0027",
+      "text": "The app crashes and payment didn't go through.",
+      "labels": [
+        {
+          "annotator": "ann_01",
+          "label": "bug_report|critical"
+        },
+        {
+          "annotator": "ann_02",
+          "label": "billing_issue|high"
+        },
+        {
+          "annotator": "ann_03",
+          "label": "bug_report|critical"
+        }
+      ],
+      "is_conflict": true,
+      "conflict_reason": "Intent disagreement detected: bug_report(2), billing_issue(1). The text contains multiple aspects or is ambiguous about primary issue. Urgency disagreement detected: critical(2), high(1). Annotators may interpret severity differently. Possible cause: Text mentions mixed billing and technical issues and mixed subscription and technical issues and mixed account and billing issues. This may justify different interpretations.",
+      "suggested_label": "bug_report|critical"
+    },
+    {
+      "id": "TICK-0028",
+      "text": "I need to cancel my subscription, but the system shows an error.",
+      "labels": [
+        {
+          "annotator": "ann_01",
+          "label": "subscription_issue|medium"
+        },
+        {
+          "annotator": "ann_02",
+          "label": "account_issue|medium"
+        },
+        {
+          "annotator": "ann_03",
+          "label": "subscription_issue|high"
+        }
+      ],
+      "is_conflict": true,
+      "conflict_reason": "Intent disagreement detected: subscription_issue(2), account_issue(1). The text contains multiple aspects or is ambiguous about primary issue. Urgency disagreement detected: medium(2), high(1). Annotators may interpret severity differently. Possible cause: Text mentions mixed billing and technical issues and mixed subscription and technical issues. This may justify different interpretations.",
+      "suggested_label": "subscription_issue|medium"
+    },
+    {
+      "id": "TICK-0046",
+      "text": "I want a refund but the app crashed during payment.",
+      "labels": [
+        {
+          "annotator": "ann_01",
+          "label": "billing_issue|high"
+        },
+        {
+          "annotator": "ann_02",
+          "label": "bug_report|critical"
+        },
+        {
+          "annotator": "ann_03",
+          "label": "billing_issue|high"
+        }
+      ],
+      "is_conflict": true,
+      "conflict_reason": "Intent disagreement detected: billing_issue(2), bug_report(1). The text contains multiple aspects or is ambiguous about primary issue. Urgency disagreement detected: high(2), critical(1). Annotators may interpret severity differently. Possible cause: Text mentions mixed billing and technical issues and mixed subscription and technical issues and mixed account and billing issues. This may justify different interpretations.",
+      "suggested_label": "billing_issue|high"
+    },
+    {
+      "id": "TICK-0047",
+      "text": "App crashes and subscription did not start.",
+      "labels": [
+        {
+          "annotator": "ann_01",
+          "label": "bug_report|critical"
+        },
+        {
+          "annotator": "ann_02",
+          "label": "subscription_issue|high"
+        },
+        {
+          "annotator": "ann_03",
+          "label": "bug_report|critical"
+        }
+      ],
+      "is_conflict": true,
+      "conflict_reason": "Intent disagreement detected: bug_report(2), subscription_issue(1). The text contains multiple aspects or is ambiguous about primary issue. Urgency disagreement detected: critical(2), high(1). Annotators may interpret severity differently. Possible cause: Text mentions mixed billing and technical issues and mixed subscription and technical issues. This may justify different interpretations.",
+      "suggested_label": "bug_report|critical"
+    },
+    {
+      "id": "TICK-0048",
+      "text": "Account locked but payment went through.",
+      "labels": [
+        {
+          "annotator": "ann_01",
+          "label": "account_issue|high"
+        },
+        {
+          "annotator": "ann_02",
+          "label": "billing_issue|medium"
+        },
+        {
+          "annotator": "ann_03",
+          "label": "account_issue|high"
+        }
+      ],
+      "is_conflict": true,
+      "conflict_reason": "Intent disagreement detected: account_issue(2), billing_issue(1). The text contains multiple aspects or is ambiguous about primary issue. Urgency disagreement detected: high(2), medium(1). Annotators may interpret severity differently. Possible cause: Text mentions mixed billing and technical issues and mixed account and billing issues. This may justify different interpretations.",
+      "suggested_label": "billing_issue|critical"
+    },
+    {
+      "id": "TICK-0049",
+      "text": "Payment failed and app won't open.",
+      "labels": [
+        {
+          "annotator": "ann_01",
+          "label": "billing_issue|critical"
+        },
+        {
+          "annotator": "ann_02",
+          "label": "bug_report|critical"
+        },
+        {
+          "annotator": "ann_03",
+          "label": "billing_issue|critical"
+        }
+      ],
+      "is_conflict": true,
+      "conflict_reason": "Intent disagreement detected: billing_issue(2), bug_report(1). The text contains multiple aspects or is ambiguous about primary issue. Possible cause: Text mentions mixed billing and technical issues and mixed account and billing issues. This may justify different interpretations.",
+      "suggested_label": "bug_report|critical"
+    }
+  ]
+}

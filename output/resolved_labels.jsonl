@@ -1,0 +1,50 @@
+{"id": "TICK-0001", "text": "I want to request a refund, but the payment has already been processed.", "suggested_label": "billing_issue|high"}
+{"id": "TICK-0002", "text": "The app crashes every time I try to log in.", "suggested_label": "bug_report|critical"}
+{"id": "TICK-0003", "text": "How can I change my account password?", "suggested_label": "account_issue|low"}
+{"id": "TICK-0004", "text": "I want to inquire about your latest promotions.", "suggested_label": "general_inquiry|low"}
+{"id": "TICK-0005", "text": "My subscription hasn't been activated yet, please assist.", "suggested_label": "subscription_issue|high"}
+{"id": "TICK-0006", "text": "Payment failed due to network error, retrying doesn't help.", "suggested_label": "billing_issue|medium"}
+{"id": "TICK-0007", "text": "The app won't open after the update.", "suggested_label": "bug_report|high"}
+{"id": "TICK-0008", "text": "I need to delete my account.", "suggested_label": "account_issue|medium"}
+{"id": "TICK-0009", "text": "App interface shows wrong information, please fix.", "suggested_label": "bug_report|high"}
+{"id": "TICK-0010", "text": "I want to know about the return policy.", "suggested_label": "general_inquiry|low"}
+{"id": "TICK-0011", "text": "I cannot receive the verification code, please help.", "suggested_label": "account_issue|medium"}
+{"id": "TICK-0012", "text": "I was charged for my subscription but haven't received benefits.", "suggested_label": "subscription_issue|high"}
+{"id": "TICK-0013", "text": "The system shows an unknown error.", "suggested_label": "bug_report|critical"}
+{"id": "TICK-0014", "text": "I forgot the email linked to my account, how can I recover it?", "suggested_label": "account_issue|medium"}
+{"id": "TICK-0015", "text": "I want to know the plan for upcoming product updates.", "suggested_label": "general_inquiry|low"}
+{"id": "TICK-0016", "text": "My account was suddenly locked, please unlock it.", "suggested_label": "account_issue|high"}
+{"id": "TICK-0017", "text": "My refund request was denied without explanation.", "suggested_label": "billing_issue|medium"}
+{"id": "TICK-0018", "text": "App crashes during payment.", "suggested_label": "bug_report|critical"}
+{"id": "TICK-0019", "text": "How do I upgrade my account plan?", "suggested_label": "account_issue|low"}
+{"id": "TICK-0020", "text": "What is your customer service phone number?", "suggested_label": "general_inquiry|low"}
+{"id": "TICK-0021", "text": "Auto-renewal failed due to network error.", "suggested_label": "subscription_issue|medium"}
+{"id": "TICK-0022", "text": "App home page shows blank screen.", "suggested_label": "bug_report|high"}
+{"id": "TICK-0023", "text": "I need to delete my account.", "suggested_label": "account_issue|medium"}
+{"id": "TICK-0024", "text": "I want to know the return process.", "suggested_label": "general_inquiry|low"}
+{"id": "TICK-0025", "text": "Login failed, password shows incorrect.", "suggested_label": "account_issue|medium"}
+{"id": "TICK-0026", "text": "I want a refund but the app says payment failed.", "suggested_label": "billing_issue|high"}
+{"id": "TICK-0027", "text": "The app crashes and payment didn't go through.", "suggested_label": "bug_report|critical"}
+{"id": "TICK-0028", "text": "I need to cancel my subscription, but the system shows an error.", "suggested_label": "subscription_issue|medium"}
+{"id": "TICK-0029", "text": "Payment failed, can you tell me why?", "suggested_label": "billing_issue|medium"}
+{"id": "TICK-0030", "text": "Cannot access account information after login.", "suggested_label": "account_issue|high"}
+{"id": "TICK-0031", "text": "I want to know about upcoming product features.", "suggested_label": "general_inquiry|low"}
+{"id": "TICK-0032", "text": "My account got locked.", "suggested_label": "account_issue|high"}
+{"id": "TICK-0033", "text": "Refund request failed due to system error.", "suggested_label": "billing_issue|high"}
+{"id": "TICK-0034", "text": "App payment page shows blank.", "suggested_label": "bug_report|critical"}
+{"id": "TICK-0035", "text": "How do I upgrade my account plan?", "suggested_label": "account_issue|medium"}
+{"id": "TICK-0036", "text": "What is the customer support phone number?", "suggested_label": "general_inquiry|low"}
+{"id": "TICK-0037", "text": "Subscription hasn't started, please help.", "suggested_label": "subscription_issue|high"}
+{"id": "TICK-0038", "text": "App opens but shows wrong screen.", "suggested_label": "bug_report|high"}
+{"id": "TICK-0039", "text": "I want to delete my account.", "suggested_label": "account_issue|medium"}
+{"id": "TICK-0040", "text": "How can I return a product?", "suggested_label": "general_inquiry|low"}
+{"id": "TICK-0041", "text": "Login shows incorrect password error.", "suggested_label": "account_issue|medium"}
+{"id": "TICK-0042", "text": "Refund request denied, need explanation.", "suggested_label": "billing_issue|medium"}
+{"id": "TICK-0043", "text": "Payment failed, please check network.", "suggested_label": "billing_issue|medium"}
+{"id": "TICK-0044", "text": "Cannot view account info after login.", "suggested_label": "account_issue|high"}
+{"id": "TICK-0045", "text": "When will the new product launch?", "suggested_label": "general_inquiry|low"}
+{"id": "TICK-0046", "text": "I want a refund but the app crashed during payment.", "suggested_label": "billing_issue|high"}
+{"id": "TICK-0047", "text": "App crashes and subscription did not start.", "suggested_label": "bug_report|critical"}
+{"id": "TICK-0048", "text": "Account locked but payment went through.", "suggested_label": "billing_issue|critical"}
+{"id": "TICK-0049", "text": "Payment failed and app won't open.", "suggested_label": "bug_report|critical"}
+{"id": "TICK-0050", "text": "I need to cancel subscription but the app shows error.", "suggested_label": "subscription_issue|medium"}
