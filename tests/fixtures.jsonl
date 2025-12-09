@@ -1,0 +1,2 @@
+{"id":"t1","text":"Please refund my order, I was charged twice","annotations":[{"annotator":"A1","intent":"refund","urgency":"high"},{"annotator":"A2","intent":"refund","urgency":"high"},{"annotator":"A3","intent":"bug_report","urgency":"medium"}]}
+{"id":"t2","text":"How can I change my password?","annotations":[{"annotator":"A1","intent":"question","urgency":"low"},{"annotator":"A2","intent":"question","urgency":"low"}]}
