@@ -1,0 +1,20 @@
+{
+  "intent_categories": {
+    "billing_issue": "Related to payments, refunds, charges",
+    "bug_report": "Software issues, crashes, functionality problems",
+    "account_issue": "Account access, recovery, settings",
+    "subscription_issue": "Subscription management, activation, renewal",
+    "general_inquiry": "General questions about services, policies"
+  },
+  "urgency_levels": {
+    "critical": "Immediate action required, system down or payment failure",
+    "high": "Important, affects user experience significantly",
+    "medium": "Important but not immediately urgent",
+    "low": "General inquiry, no immediate impact"
+  },
+  "combined_label_rules": {
+    "billing_and_bug": "If payment-related AND app crash: prioritize billing_issue + critical urgency",
+    "subscription_and_bug": "If subscription-related AND app crash: prioritize bug_report + critical urgency",
+    "account_and_other": "If account-related AND something else: prioritize the non-account issue"
+  }
+}
